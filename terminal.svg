@@ -108,7 +108,7 @@ text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMon
 <text x="150.0" y="813" fill="#c9d1d9" textLength="294.0" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:6.800s">committers --rank --country algeria</text>
 <g class="r" style="animation-delay:6.800s"><g style="animation:k5 0.785s steps(35) 6.950s forwards"><rect x="150.0" y="799" width="306.0" height="21" fill="#0d1117" class="h" style="animation-delay:7.840s"/><rect x="150.0" y="800" width="8.4" height="17" fill="#39d353" class="h" style="animation-delay:7.840s"/></g></g>
 <text x="40.8" y="834" fill="#bc8cff" textLength="84.0" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:7.865s">rank      </text>
-<text x="124.8" y="834" fill="#39d353" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:7.865s">#128</text>
+<text x="124.8" y="834" fill="#39d353" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:7.865s">#126</text>
 <text x="158.4" y="834" fill="#6e7681" textLength="420.0" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:7.865s">  in Algeria on committers.top (all contributions)</text>
 <text x="24.0" y="863" fill="#39d353" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:8.040s">walid@usthb</text>
 <text x="116.4" y="863" fill="#58a6ff" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:8.040s">:~$ </text>
@@ -325,7 +325,7 @@ text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMon
 <text x="40.8" y="1653" fill="#c9d1d9" textLength="109.2" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:14.180s">HTML         </text>
 <rect x="158.4" y="1642" width="8.7" height="12" rx="2" fill="#e34c26" class="r g" style="animation-delay:14.180s"/>
 <text x="590.4" y="1653" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:14.180s">  0.8%</text>
-<text x="24.0" y="1674" fill="#6e7681" textLength="420.0" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:14.240s"># synced 2026-12-04 00:00 UTC by assets/publish.sh</text>
+<text x="24.0" y="1674" fill="#6e7681" textLength="420.0" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:14.240s"># synced 2026-12-04 12:00 UTC by assets/publish.sh</text>
 <text x="24.0" y="1703" fill="#39d353" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:14.415s">walid@usthb</text>
 <text x="116.4" y="1703" fill="#58a6ff" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="700" class="r" style="animation-delay:14.415s">:~$ </text>
 <text x="150.0" y="1703" fill="#c9d1d9" textLength="193.2" lengthAdjust="spacingAndGlyphs" class="r" style="animation-delay:14.415s">fortune -s dev | cowsay</text>
